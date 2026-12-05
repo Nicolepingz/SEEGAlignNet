@@ -1,5 +1,7 @@
 # SEEGAlignNet
 
+Data Link : https://pan.quark.cn/s/fd0d440d3a78
+
 **Patient-Independent SEEG Seizure Detection via Brain-Region Functional Alignment and Dual-View Graph Learning**
 
 PyTorch implementation of the accompanying manuscript. SEEGAlignNet learns brain-region-aligned SEEG representations across patients and combines functional and structural graph views for seizure detection.
@@ -19,6 +21,7 @@ PyTorch implementation of the accompanying manuscript. SEEGAlignNet learns brain
 - `results/predictions/*.csv`: archived per-window predictions for all 33 patients; `results/reported_33patients.json` holds the reference metrics.
 - `data/HUP_contacts33_brain_region_labels.xlsx`: contact-to-brain-region labels used by preprocessing.
 - The full 33-patient raw recordings and the 21 GB preprocessed cache are **not** distributed. Full-cohort training requires authorized access to the raw MAT recordings or a compatible complete cache.
+
 
 ## Environment
 
