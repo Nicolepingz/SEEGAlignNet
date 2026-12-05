@@ -1,0 +1,284 @@
+{
+  "protocol": "leave-one-patient-out, 5 inner folds, subject-calibrated OOF threshold",
+  "n_patients": 33,
+  "mean": {
+    "accuracy": 0.8425,
+    "sensitivity": 0.8167,
+    "specificity": 0.8845,
+    "f1": 0.8547,
+    "auc": 0.8964
+  },
+  "median": {
+    "accuracy": 0.9097,
+    "sensitivity": 0.9143,
+    "specificity": 1.0,
+    "f1": 0.9161,
+    "auc": 0.9968
+  },
+  "per_patient": [
+    {
+      "patient": "hup112",
+      "accuracy": 0.8247,
+      "sensitivity": 0.7128,
+      "specificity": 1.0,
+      "f1": 0.8323,
+      "auc": 0.944
+    },
+    {
+      "patient": "hup116",
+      "accuracy": 0.5222,
+      "sensitivity": 0.5333,
+      "specificity": 0.5,
+      "f1": 0.5981,
+      "auc": 0.641
+    },
+    {
+      "patient": "hup117",
+      "accuracy": 0.4222,
+      "sensitivity": 0.28,
+      "specificity": 0.6,
+      "f1": 0.35,
+      "auc": 0.308
+    },
+    {
+      "patient": "hup130",
+      "accuracy": 0.5655,
+      "sensitivity": 0.5185,
+      "specificity": 0.65,
+      "f1": 0.6054,
+      "auc": 0.6644
+    },
+    {
+      "patient": "hup133",
+      "accuracy": 0.9149,
+      "sensitivity": 0.875,
+      "specificity": 1.0,
+      "f1": 0.9333,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup134",
+      "accuracy": 0.9524,
+      "sensitivity": 1.0,
+      "specificity": 0.9333,
+      "f1": 0.9231,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup135",
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup139",
+      "accuracy": 0.9603,
+      "sensitivity": 0.9242,
+      "specificity": 1.0,
+      "f1": 0.9606,
+      "auc": 0.9992
+    },
+    {
+      "patient": "hup140",
+      "accuracy": 0.8598,
+      "sensitivity": 0.9935,
+      "specificity": 0.5167,
+      "f1": 0.9107,
+      "auc": 0.9394
+    },
+    {
+      "patient": "hup141",
+      "accuracy": 0.6118,
+      "sensitivity": 0.4,
+      "specificity": 1.0,
+      "f1": 0.5714,
+      "auc": 0.8642
+    },
+    {
+      "patient": "hup142",
+      "accuracy": 0.8102,
+      "sensitivity": 0.6623,
+      "specificity": 1.0,
+      "f1": 0.7969,
+      "auc": 0.9126
+    },
+    {
+      "patient": "hup144",
+      "accuracy": 0.984,
+      "sensitivity": 0.9766,
+      "specificity": 1.0,
+      "f1": 0.9881,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup146",
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup148",
+      "accuracy": 0.7102,
+      "sensitivity": 0.819,
+      "specificity": 0.5,
+      "f1": 0.7884,
+      "auc": 0.7053
+    },
+    {
+      "patient": "hup150",
+      "accuracy": 0.9455,
+      "sensitivity": 0.9143,
+      "specificity": 1.0,
+      "f1": 0.9552,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup151",
+      "accuracy": 0.9781,
+      "sensitivity": 0.9675,
+      "specificity": 1.0,
+      "f1": 0.9835,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup157",
+      "accuracy": 0.7735,
+      "sensitivity": 0.6612,
+      "specificity": 1.0,
+      "f1": 0.796,
+      "auc": 0.9968
+    },
+    {
+      "patient": "hup160",
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup162",
+      "accuracy": 0.7356,
+      "sensitivity": 0.5965,
+      "specificity": 1.0,
+      "f1": 0.7473,
+      "auc": 0.8104
+    },
+    {
+      "patient": "hup163",
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup164",
+      "accuracy": 0.9478,
+      "sensitivity": 0.9865,
+      "specificity": 0.9,
+      "f1": 0.9542,
+      "auc": 0.9984
+    },
+    {
+      "patient": "hup166",
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup171",
+      "accuracy": 0.9097,
+      "sensitivity": 0.8452,
+      "specificity": 1.0,
+      "f1": 0.9161,
+      "auc": 0.9776
+    },
+    {
+      "patient": "hup172",
+      "accuracy": 0.9647,
+      "sensitivity": 0.9483,
+      "specificity": 1.0,
+      "f1": 0.9735,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup177",
+      "accuracy": 0.8657,
+      "sensitivity": 0.7568,
+      "specificity": 1.0,
+      "f1": 0.8615,
+      "auc": 0.989
+    },
+    {
+      "patient": "hup179",
+      "accuracy": 0.8529,
+      "sensitivity": 0.9318,
+      "specificity": 0.7931,
+      "f1": 0.8454,
+      "auc": 0.9267
+    },
+    {
+      "patient": "hup180",
+      "accuracy": 0.5917,
+      "sensitivity": 0.5229,
+      "specificity": 0.7167,
+      "f1": 0.623,
+      "auc": 0.5639
+    },
+    {
+      "patient": "hup181",
+      "accuracy": 0.6609,
+      "sensitivity": 0.614,
+      "specificity": 0.7966,
+      "f1": 0.7292,
+      "auc": 0.7774
+    },
+    {
+      "patient": "hup185",
+      "accuracy": 0.623,
+      "sensitivity": 0.7317,
+      "specificity": 0.4,
+      "f1": 0.7229,
+      "auc": 0.7019
+    },
+    {
+      "patient": "hup187",
+      "accuracy": 0.9942,
+      "sensitivity": 0.991,
+      "specificity": 1.0,
+      "f1": 0.9955,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup188",
+      "accuracy": 0.8487,
+      "sensitivity": 0.7895,
+      "specificity": 0.9474,
+      "f1": 0.8671,
+      "auc": 0.8622
+    },
+    {
+      "patient": "hup190",
+      "accuracy": 0.9712,
+      "sensitivity": 1.0,
+      "specificity": 0.9333,
+      "f1": 0.9753,
+      "auc": 1.0
+    },
+    {
+      "patient": "hup60",
+      "accuracy": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "auc": 1.0
+    }
+  ]
+}
