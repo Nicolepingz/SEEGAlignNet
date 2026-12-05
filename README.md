@@ -1,8 +1,6 @@
 # SEEGAlignNet
 
-Data Link : https://pan.quark.cn/s/fd0d440d3a78
 
-**Patient-Independent SEEG Seizure Detection via Brain-Region Functional Alignment and Dual-View Graph Learning**
 
 PyTorch implementation of the accompanying manuscript. SEEGAlignNet learns brain-region-aligned SEEG representations across patients and combines functional and structural graph views for seizure detection.
 
@@ -10,11 +8,12 @@ PyTorch implementation of the accompanying manuscript. SEEGAlignNet learns brain
 
 *Figure 1. Overview of SEEGAlignNet. (A) Heterogeneous SEEG input and preprocessing; (B) brain-region functional alignment encoder; (C) dual-view dynamic graph attention detector.*
 
-> **Note:** The package ships released weights for the **full 33-patient LOPO cohort**. The default command runs inference with the released encoders and detectors and reproduces the manuscript Table II (ACC 84.25% / AUROC 89.64%). It does **not** retrain; full-cohort retraining requires the authorized raw recordings.
 
 ## Dataset
 
 - `data/demo_<patient>.npz` for all 33 held-out patients (hup60 … hup190): every 10 s window used for that patient in its LOPO round, **5171 windows total** (500 Hz, at most 64 contacts). Fields: `x` (N × 64 × 5000), `mask`, `adj`, `label` (interictal=0, ictal=1), `session`.
+- Raw Dataset link: https://openneuro.org/datasets/ds004100/versions/1.1.3.
+- Preprocessed data Link: https://pan.quark.cn/s/fd0d440d3a78
 - `checkpoints/stage1/<patient>_supcon_knn.pt`: 33 released alignment encoders.
 - `checkpoints/stage2/<patient>/fold_<k>/best_model.pt`: 165 released detectors (33 patients × 5 inner folds).
 - `results/calibration.json`: per-patient temperature (five folds) and development-OOF Youden-J threshold for all 33 patients.
